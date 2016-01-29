@@ -4,5 +4,5 @@ Add a wiki image:
 
 ![test wiki image](wikiimagetest.png)
 
-[link to Home wiki](Home.md)
+[link to Home wiki](https://github.com/Jing-Ran/testrepo/wiki)
 
